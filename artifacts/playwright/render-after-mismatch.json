@@ -1,0 +1,116 @@
+{
+  "game": "memory-duel-hot-seat",
+  "paused": false,
+  "game_over": false,
+  "winner": null,
+  "current_player": 2,
+  "scores": {
+    "player1": 0,
+    "player2": 0
+  },
+  "timers_ms": {
+    "player1": 38133.333333333605,
+    "player2": 39966.66666666667
+  },
+  "cursor_index": 1,
+  "matched_pairs": 0,
+  "pending_mismatch_ms": 0,
+  "cards": [
+    {
+      "index": 0,
+      "symbol": "B",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 1,
+      "symbol": "H",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 2,
+      "symbol": "F",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 3,
+      "symbol": "F",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 4,
+      "symbol": "A",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 5,
+      "symbol": "E",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 6,
+      "symbol": "E",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 7,
+      "symbol": "H",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 8,
+      "symbol": "C",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 9,
+      "symbol": "D",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 10,
+      "symbol": "B",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 11,
+      "symbol": "A",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 12,
+      "symbol": "G",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 13,
+      "symbol": "G",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 14,
+      "symbol": "D",
+      "matched": false,
+      "face_up": false
+    },
+    {
+      "index": 15,
+      "symbol": "C",
+      "matched": false,
+      "face_up": false
+    }
+  ]
+}
