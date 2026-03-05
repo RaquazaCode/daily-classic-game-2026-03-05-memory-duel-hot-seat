@@ -19,8 +19,9 @@ function testTurnScoringAndMismatch() {
     if (!pairs.has(card.symbol)) pairs.set(card.symbol, []);
     pairs.get(card.symbol).push(idx);
   });
-  const firstPair = [...pairs.values()].find((list) => list.length === 2);
-  const mismatchPair = [...pairs.values()].slice(0, 2).flat().slice(0, 2);
+  const pairLists = [...pairs.values()].filter((list) => list.length === 2);
+  const firstPair = pairLists[0];
+  const mismatchPair = [pairLists[0][0], pairLists[1][0]];
 
   game.flipCard(mismatchPair[0]);
   game.flipCard(mismatchPair[1]);
